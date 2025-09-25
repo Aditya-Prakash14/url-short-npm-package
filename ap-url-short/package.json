@@ -1,0 +1,69 @@
+{
+  "name": "ap-url-short",
+  "version": "1.0.0",
+  "description": "A powerful and flexible URL shortener library with analytics, custom domains, expiration, and more",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint src/**/*.ts",
+    "lint:fix": "eslint src/**/*.ts --fix",
+    "prepublishOnly": "npm run build && npm test",
+    "example": "node examples/basic-usage.js",
+    "example:express": "node examples/express-server.js"
+  },
+  "keywords": [
+    "url",
+    "shortener",
+    "link",
+    "redirect",
+    "analytics",
+    "custom-domain",
+    "qr-code",
+    "statistics",
+    "api"
+  ],
+  "author": "Aditya Prakash",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Aditya-Prakash14/ap-url-short.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Aditya-Prakash14/ap-url-short/issues"
+  },
+  "homepage": "https://github.com/Aditya-Prakash14/ap-url-short#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "nanoid": "^4.0.2",
+    "validator": "^13.11.0",
+    "qrcode": "^1.5.3"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.5",
+    "@types/node": "^20.6.3",
+    "@types/qrcode": "^1.5.2",
+    "@types/validator": "^13.11.2",
+    "@typescript-eslint/eslint-plugin": "^6.7.2",
+    "@typescript-eslint/parser": "^6.7.2",
+    "eslint": "^8.49.0",
+    "express": "^4.18.2",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.1",
+    "typescript": "^5.2.2"
+  },
+  "files": [
+    "dist/",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
